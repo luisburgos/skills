@@ -10,7 +10,7 @@
       "source": "./",
       "strict": false,
       "version": "0.6.0",
-      "description": "Personal workflow and skill authoring: the weekly cycle, and naming skills.",
+      "description": "Skill authoring: naming skills.",
       "author": {
         "name": "Luis Burgos"
       },
@@ -20,10 +20,7 @@
       "keywords": [
         "skills",
         "authoring",
-        "naming",
-        "weekly-review",
-        "goal-setting",
-        "continuous-improvement"
+        "naming"
       ],
       "skills": "./skills/personal/"
     },
