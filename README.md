@@ -107,7 +107,7 @@ Every skill here is user-invoked.
 
 ### luisburgos-skills
 
-Personal workflow and skill authoring.
+Skill authoring.
 
 #### Model-invoked
 
@@ -115,54 +115,6 @@ Reachable by the model or by you.
 
 - **[naming-skills](./skills/personal/naming-skills/SKILL.md)** — name a new skill, or
   audit existing names, against this repo's action/reference taxonomy.
-
-The **weekly cycle** — a repeating, measured work cycle of one ISO week: collect
-what happened, review it, assess it against the goals the cycle started with,
-then set the next cycle's goals. Domain-agnostic: a goal can be a refactor, a
-portfolio sale or a job application, and the machinery treats them the same. The loop closes because the goals written at the end of
-one cycle are what the next is measured against. Adapted from Watts Humphrey's
-Personal Software Process, moved from task scale to cycle scale.
-
-Its four steps and the model they share are reachable by the model because
-something already gates them: each step runs behind a user-invoked facade that
-decides when the cycle advances. Putting the flag here too would not add a
-second gate, it would break the facade's ability to delegate.
-
-- **[weekly-cycle-model](./skills/personal/weekly-cycle-model/SKILL.md)** — the shared
-  model: the sequence, the artifact contract, and the rules the other six obey.
-  Reference, not steps.
-- **[collecting-cycle-data](./skills/personal/collecting-cycle-data/SKILL.md)** — the
-  mechanical half: git across the configured repos, plus an optional task export.
-- **[writing-cycle-review](./skills/personal/writing-cycle-review/SKILL.md)** — the
-  interpretive half: the readable narrative of a cycle.
-- **[assessing-cycle-goals](./skills/personal/assessing-cycle-goals/SKILL.md)** — measure
-  the cycle against its goals, score the estimates, and close it.
-- **[setting-cycle-goals](./skills/personal/setting-cycle-goals/SKILL.md)** — draft the
-  next cycle's goals with theory and practice confidence estimates.
-
-#### User-invoked
-
-Reachable only by typing the name.
-
-The three cycle **facades** — each wrapping the step skills into a command you run
-— plus the two cycle skills no facade covers. Nothing else decides when these run,
-so the gate has to be you.
-
-- **[recap](./skills/personal/recap/SKILL.md)** — close a finished cycle's record: collect
-  what happened, then optionally write the review. Facade over
-  `collecting-cycle-data` and `writing-cycle-review`.
-- **[recheck](./skills/personal/recheck/SKILL.md)** — close a cycle against its goals: judge
-  each, score the estimates, write the assessment, freeze the history row. Facade
-  over `assessing-cycle-goals`.
-- **[reaim](./skills/personal/reaim/SKILL.md)** — set the coming cycle's goals with theory
-  and practice estimates, carrying or dropping what did not land. Facade over
-  `setting-cycle-goals`.
-- **[configuring-cycle-tracking](./skills/personal/configuring-cycle-tracking/SKILL.md)**
-  — one-time setup: artifact root, repos to scan, task source, timezone. It
-  writes the config every later tally reads, so a stray run would silently
-  redefine what every cycle is measured against.
-- **[reviewing-cycle-trends](./skills/personal/reviewing-cycle-trends/SKILL.md)** — read
-  across many cycles for carried goals, estimate calibration, and gaps.
 
 ## Local development
 
@@ -183,6 +135,7 @@ per file, immutable once accepted:
 - [0003 — Skill naming taxonomy](./.agents/adr/0003-skill-naming-taxonomy.md)
 - [0004: One plugin per audience, from one marketplace](./.agents/adr/0004-one-plugin-per-audience.md)
 - [0005: Group skills in a folder per plugin](./.agents/adr/0005-folder-per-plugin.md)
+- [0006: Retire a skill by deleting it](./.agents/adr/0006-retire-by-deleting.md)
 
 ## Credits
 
